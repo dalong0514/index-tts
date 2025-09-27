@@ -69,6 +69,8 @@ webui = [
 ]
 # To install the DeepSpeed support, use `uv sync --extra deepspeed` (or `--all-extras`).
 deepspeed = [
+  "setuptools>=68",
+  "wheel",
   "deepspeed==0.17.1",
 ]
 
